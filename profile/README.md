@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" width="100%" alt="Eclipser Labs"/>
+  <img src="assets/cover.png" width="100%" alt="Sheringford"/>
 </p>
 
 # Sheringford
