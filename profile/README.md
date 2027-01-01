@@ -2,7 +2,7 @@
   <img src="assets/cover.png" width="100%" alt="Eclipser Labs"/>
 </p>
 
-# Sheringford Labs
+# Sheringford
 
 **Independent software engineering and research.**
 
@@ -13,5 +13,3 @@ Projects are developed in the open. Some become maintained tools; others remain 
 ## Projects
 
 Each repository has its own scope, documentation, and development status.
-
-[Explore our repositories](https://github.com/orgs/eclipserlabs/repositories)
